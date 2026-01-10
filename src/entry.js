@@ -4,4 +4,5 @@ import "./styles.css";
 
 
 console.log("Hello, world!");
+pageLoader.loadBasic();
 pageLoader.loadMain();

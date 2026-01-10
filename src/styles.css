@@ -1,3 +1,67 @@
 
 
+* {
+    font-family: Roboto;
+    color: white;
+}
 
+
+:root {
+    --primary-color: #43434a;
+    --secondary-color: #a1a1ab;
+}
+
+
+body {
+    margin: 0px;
+    background-color: var(--secondary-color);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.top {
+    display: flex;
+    justify-content: center;
+    background-color: var(--primary-color);
+    width: 100%;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+.top nav {
+    display: flex;
+    gap: 15px;
+}
+
+.top button {
+    border-bottom: none;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 6rem;
+    height: 3rem;
+    color: black;
+}
+
+
+#content {
+    width: min(50vw);
+    height: 100vh;
+    background-color: var(--primary-color);
+    border-radius: 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#content h1 {
+    text-align: center;
+}
+
+#content div.section {
+    background-color: var(--secondary-color);
+}
